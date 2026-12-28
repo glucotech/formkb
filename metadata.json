@@ -1,0 +1,6 @@
+{
+  "name": "SizeMitra",
+  "description": "Offline exam and government portal photo, signature, and PDF resizer for Indian students and service operators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
